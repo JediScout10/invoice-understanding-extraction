@@ -55,6 +55,18 @@ The three OCR models contain 7,854,927 stored ONNX tensor elements in total. Thi
 trainable-parameter count. Per-model sizes, hashes, licensing evidence, and the legacy-classifier qualification
 are recorded in `artifacts/models.json`.
 
+## Dataset license and split manifest
+
+The original dataset README and `LICENSE.txt` identify the dataset license as CC BY-NC 4.0. It permits sharing
+licensed material and adaptations for noncommercial purposes, subject to attribution and other conditions.
+The license does not specifically clarify whether publishing a derived document-ID split manifest is permitted,
+so permission to publish `data/split_manifest.csv` is unconfirmed. This is not a claim of legal permission or
+prohibition. The underlying documents have rights separate from the dataset license.
+
+The manifest exists locally and records the frozen seed-42 split: 200 development and 150 held-out documents.
+The split-creation script is unavailable, limiting independent reproduction of the exact split. Keep
+`data/split_manifest.csv` out of Git; do not stage or commit it while publication permission is unconfirmed.
+
 ## Review and evidence status
 
 Label Studio configuration and development task generation exist in `artifacts/label_studio/`. Human review,
@@ -63,6 +75,7 @@ missing; see `agent_traces/README.md` and `evidence/DEMO.md`.
 
 ## Held-out test status
 
-Held-out evaluation has not been performed. There is no Git commit or frozen tag yet. Do not evaluate the test
-annotations until the solution is frozen and test predictions have been saved. The split is unchanged; see
+Held-out evaluation has not been performed. An initial Git commit exists (`badeb12`); no frozen tag has been
+created. Do not evaluate the test annotations until the solution is frozen and test predictions have been saved.
+The split is unchanged; see
 `data/SPLIT_RATIONALE.md` for the missing duplicate/vendor grouping and other limitations.

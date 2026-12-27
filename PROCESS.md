@@ -6,7 +6,7 @@ Do not infer missing dates, hours, or results.
 
 Reconstructed from project files; exact dates are not confirmed.
 
-- Created the seed-42 split manifest. The script that created it is not in this repository.
+- The local `data/split_manifest.csv` records the frozen seed-42 split: 200 development and 150 held-out documents. The split-creation script is unavailable, limiting independent reproduction of the exact split.
 - Tried PaddleOCR, then moved to RapidOCR. The original development OCR run covered 200 documents and 334 pages.
 - Invoice-number results: V9 129/190, V10 172/190, V10.1 170/190; the logistic-regression ranker scored 164/190.
 - Visually checked 44 failure or unannotated cases.
@@ -36,6 +36,13 @@ Reconstructed from project files; exact dates are not confirmed.
 
 - Label Studio configuration and task generation exist, but human review, a reviewed export, and a change log are not complete.
 - Genuine agent trace exports are missing. The demo recording is missing.
-- There is no Git commit or frozen tag. The held-out test has not been evaluated; no held-out annotations were accessed during these audits.
+- An initial Git commit exists (badeb12); no frozen tag has been created. The held-out test has not been evaluated; no held-out annotations were accessed during these audits.
 - The split has not been changed. As documented in `data/SPLIT_RATIONALE.md`, duplicate/near-duplicate and vendor grouping were not performed, and vendor/layout/scan-quality coverage targets are not documented. The split-creation script is unavailable.
 - Freeze time and time spent are not recorded. Changes after held-out testing are not applicable because held-out testing has not occurred.
+
+## 28 Dec 2026: dataset license review
+
+- Inspected the original dataset `README.md` and `LICENSE.txt` only; no annotation contents were accessed.
+- The dataset is licensed under CC BY-NC 4.0. The license permits sharing licensed material and adaptations for noncommercial purposes subject to attribution and other conditions.
+- The license does not specifically clarify whether a derived manifest containing document IDs and split assignments may be published. Permission to publish `data/split_manifest.csv` is unconfirmed; this review makes no claim of legal permission or prohibition.
+- The underlying documents have rights separate from the dataset license. Keep `data/split_manifest.csv` out of Git and do not stage or commit it while publication permission is unconfirmed.
