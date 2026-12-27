@@ -1,0 +1,14 @@
+[project]
+name = "invoice-extraction"
+version = "1.0.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "numpy", "pymupdf", "rapidocr==3.10.1", "onnxruntime", "jsonschema", "scikit-learn",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/invoice"]

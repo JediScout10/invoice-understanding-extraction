@@ -1,0 +1,54 @@
+{
+  "package": "rapidocr 3.10.1",
+  "model_configuration": "PP-OCRv6 small detection and recognition; PP-OCRv4 mobile classifier",
+  "combined_file_size_bytes": 31749509,
+  "total_stored_onnx_tensor_elements": 7854927,
+  "tensor_count_note": "This is a count of stored ONNX tensor elements, not a verified trainable-parameter count.",
+  "assignment_limit": {
+    "maximum_parameters": 4000000000,
+    "assessment": "The measured stored tensor-element count is below the numeric limit; it is not an independent verification of trainable parameter count."
+  },
+  "redistribution": {
+    "license": "Apache-2.0",
+    "conditions": "Redistribution must include a copy of the applicable Apache-2.0 license, retain applicable copyright, attribution, and NOTICE material, and mark modified files with prominent change notices."
+  },
+  "models": [
+    {
+      "role": "detection",
+      "file": "PP-OCRv6_det_small.onnx",
+      "size_bytes": 9929594,
+      "stored_onnx_tensor_elements": 2453416,
+      "sha256": "090f04abcd9d9a7498bc4ebf677e4cb9bdce1fe4197ddb7e529f1ef44e1ff94f",
+      "artifact_source": "https://www.modelscope.cn/models/RapidAI/RapidOCR/resolve/v3.10.0/onnx/PP-OCRv6/det/PP-OCRv6_det_small.onnx",
+      "upstream_model": "PaddlePaddle PP-OCRv6 small detection",
+      "license": "Apache-2.0",
+      "license_evidence": "Official PaddlePaddle model card identifies license: apache-2.0.",
+      "license_source": "https://huggingface.co/PaddlePaddle/PP-OCRv6_small_det"
+    },
+    {
+      "role": "recognition",
+      "file": "PP-OCRv6_rec_small.onnx",
+      "size_bytes": 21234383,
+      "stored_onnx_tensor_elements": 5267734,
+      "sha256": "6f327246b50388f3c176ae304bd95767ea6dc0c9ae92153ef8cbe210b3c14884",
+      "artifact_source": "https://www.modelscope.cn/models/RapidAI/RapidOCR/resolve/v3.10.0/onnx/PP-OCRv6/rec/PP-OCRv6_rec_small.onnx",
+      "upstream_model": "PaddlePaddle PP-OCRv6 small recognition",
+      "license": "Apache-2.0",
+      "license_evidence": "Official PaddlePaddle model card identifies license: apache-2.0.",
+      "license_source": "https://huggingface.co/PaddlePaddle/PP-OCRv6_small_rec"
+    },
+    {
+      "role": "text-angle classification",
+      "file": "ch_ppocr_mobile_v2.0_cls_mobile.onnx",
+      "size_bytes": 585532,
+      "stored_onnx_tensor_elements": 133777,
+      "sha256": "e47acedf663230f8863ff1ab0e64dd2d82b838fceb5957146dab185a89d6215c",
+      "artifact_source": "https://www.modelscope.cn/models/RapidAI/RapidOCR/resolve/v3.10.0/onnx/PP-OCRv4/cls/ch_ppocr_mobile_v2.0_cls_mobile.onnx",
+      "upstream_model": "PaddleOCR ch_ppocr_mobile_v2.0_cls",
+      "license": "Apache-2.0",
+      "license_evidence": "RapidOCR 3.10.1 installed model-specific MODEL_LICENSES.md explicitly covers registered models, including this legacy classifier, under Apache-2.0. This notice is included in the installed distribution and verified against its RECORD.",
+      "license_source": "rapidocr-3.10.1.dist-info/licenses/MODEL_LICENSES.md",
+      "license_qualification": "A separate upstream classifier-specific model card/license was not located. The Apache-2.0 attribution for this classifier relies on RapidOCR's packaged model-specific notice, not solely on RapidOCR's software package license."
+    }
+  ]
+}

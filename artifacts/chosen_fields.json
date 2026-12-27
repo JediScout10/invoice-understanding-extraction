@@ -1,0 +1,17 @@
+{
+ "fields": [
+  "invoice_number",
+  "invoice_date",
+  "total_amount",
+  "amount_due",
+  "purchase_order"
+ ],
+ "reason": "The five most frequently annotated of the seven fields in the development set; due_date (31) and total_tax_amount (45) are left out for time.",
+ "development_annotation_counts": {
+  "invoice_number": 190,
+  "invoice_date": 195,
+  "total_amount": 133,
+  "amount_due": 77,
+  "purchase_order": 60
+ }
+}

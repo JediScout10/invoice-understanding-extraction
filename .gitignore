@@ -1,0 +1,36 @@
+.venv/
+__pycache__/
+data/pdfs/
+data/annotations/
+*with_images*.json
+
+
+# OCR and document-derived outputs
+outputs/dev/ocr.jsonl
+outputs/dev/ocr_audit.jsonl
+outputs/dev/baseline/
+outputs/dev/final/
+outputs/dev/audit/
+outputs/test/
+
+# Per-document experiment artifacts
+experiments/v9_v10_v10_1/logs/
+experiments/v9_v10_v10_1/outputs/
+experiments/visual_validation_44.csv
+
+# Per-document reports
+reports/dev/*_disagreements.csv
+reports/dev/audit/*_disagreements.csv
+
+# Generated Label Studio tasks and review data
+artifacts/label_studio/tasks_all_dev.json
+artifacts/label_studio/review_doc_ids.txt
+artifacts/label_studio/reviewed_export.json
+artifacts/label_studio/change_log.jsonl
+artifacts/label_studio/*.jpg
+artifacts/label_studio/*.png
+
+# Credentials
+.env
+.env.*
+!.env.example

@@ -1,0 +1,65 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "id",
+  "filename",
+  "fileurl",
+  "fields"
+ ],
+ "properties": {
+  "id": {
+   "type": "string"
+  },
+  "filename": {
+   "type": "string"
+  },
+  "fileurl": {
+   "type": "string"
+  },
+  "fields": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "invoice_number",
+    "invoice_date",
+    "total_amount",
+    "amount_due",
+    "purchase_order"
+   ],
+   "properties": {
+    "invoice_number": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "invoice_date": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "total_amount": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "amount_due": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "purchase_order": {
+     "type": [
+      "string",
+      "null"
+     ]
+    }
+   }
+  }
+ }
+}

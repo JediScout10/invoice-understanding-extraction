@@ -1,0 +1,41 @@
+# Process log
+
+Do not infer missing dates, hours, or results.
+
+## Work before 28 Dec 2026
+
+Reconstructed from project files; exact dates are not confirmed.
+
+- Created the seed-42 split manifest. The script that created it is not in this repository.
+- Tried PaddleOCR, then moved to RapidOCR. The original development OCR run covered 200 documents and 334 pages.
+- Invoice-number results: V9 129/190, V10 172/190, V10.1 170/190; the logistic-regression ranker scored 164/190.
+- Visually checked 44 failure or unannotated cases.
+- V10.2 was reported as 175/190, but its code was not delivered; it is unverified and was not used.
+- Time spent: not recorded.
+
+## 28 Dec 2026: implementation and initial audit
+
+- Reproduced V9, V10, and V10.1 predictions byte for byte.
+- Found that OCR rendering had depended on annotation `image_dims`. The packaged renderer uses 200 DPI: 199/200 first pages matched in size, one differed by 1 pixel, and rendered pixels differed slightly on 261/334 pages.
+- On 31 single-page documents, invoice-number predictions were unchanged for all 31; 1,640/1,814 OCR lines were identical.
+- `outputs/dev/ocr.jsonl` remains from the original notebook render with page sizes added; it was not produced by the packaged OCR command.
+- Added rules for invoice date, total amount, amount due, and purchase order; added baseline extraction, scoring, schemas, validation, and Label Studio conversion.
+- The first total rules produced many predictions on documents without a total. Final `amount_due` development value F1 was below baseline.
+- A small model and vendor/layout breakdown were not attempted.
+
+## 28 Dec 2026: follow-up packaged OCR and audit-only evaluation
+
+- Ran the packaged OCR command on the development split into `outputs/dev/ocr_audit.jsonl`, leaving `outputs/dev/ocr.jsonl` untouched. The command completed for all 200 development PDFs and 334 pages with zero OCR failures. Two invocations stopped with `OSError [Errno 22]` while writing at 160 and 199 processed documents; resuming completed the remaining work.
+- Compared the audit OCR with the prior artifact: page counts and dimensions matched; OCR text entries were 25,448 versus 25,389, with 3,799 text-string, 10,645 confidence-score, and 5,745 bounding-box differences.
+- Generated baseline and final predictions from the audit OCR into `outputs/dev/audit/{baseline,final}/` using a temporary script calling the extraction function directly. Each has 200 records and zero extraction errors; the baseline has 675 proposals and final has 1,137. Both prediction sets passed the existing schemas.
+- Evaluated only against development annotations at `C:\Users\rohit\Downloads\INV-CDIP-Dataset\annotation`. Latest audit-only micro value F1: baseline 0.6286, final 0.7727. Latest audit-only micro value+page+box F1: baseline 0.4992, final 0.6985. Audit reports are in `reports/dev/audit/`; historical reports in `reports/dev/` were preserved.
+- The evaluator assumes reference page 1 because annotations have no page number. Combined scores do not establish true page correctness.
+- Audited all three OCR model files and recorded their sizes, hashes, tensor-element counts, and licensing evidence in `artifacts/models.json`. The total is 7,854,927 stored ONNX tensor elements, not a verified trainable-parameter count. The legacy classifier's Apache-2.0 evidence relies on RapidOCR's installed model-specific license notice; a separate upstream classifier-specific model card was not located.
+
+## Remaining work and limitations
+
+- Label Studio configuration and task generation exist, but human review, a reviewed export, and a change log are not complete.
+- Genuine agent trace exports are missing. The demo recording is missing.
+- There is no Git commit or frozen tag. The held-out test has not been evaluated; no held-out annotations were accessed during these audits.
+- The split has not been changed. As documented in `data/SPLIT_RATIONALE.md`, duplicate/near-duplicate and vendor grouping were not performed, and vendor/layout/scan-quality coverage targets are not documented. The split-creation script is unavailable.
+- Freeze time and time spent are not recorded. Changes after held-out testing are not applicable because held-out testing has not occurred.

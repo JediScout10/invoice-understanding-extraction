@@ -1,0 +1,11 @@
+<View>
+  <Image name="page" value="$image" zoom="true" zoomControl="true"/>
+  <RectangleLabels name="field" toName="page">
+    <Label value="invoice_number"/>
+    <Label value="invoice_date"/>
+    <Label value="total_amount"/>
+    <Label value="amount_due"/>
+    <Label value="purchase_order"/>
+  </RectangleLabels>
+  <TextArea name="value" toName="page" perRegion="true" editable="true" maxSubmissions="1" rows="1" placeholder="value"/>
+</View>
