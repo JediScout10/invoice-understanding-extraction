@@ -1,0 +1,440 @@
+id,field,reference,predicted,type
+fgwd0023,invoice_number,6316,6316,"right value, wrong page or box"
+fhkc0141,invoice_number,,BUDGET#MF1,spurious
+fjmp0115,invoice_number,0-903-7,0-903-7,"right value, wrong page or box"
+fkwb0046,invoice_number,016756847,000094,wrong value
+fmcw0012,invoice_number,CO-06,CO-06,"right value, wrong page or box"
+fmnp0115,invoice_number,1576-10,1576-10,"right value, wrong page or box"
+fpym0047,invoice_number,951695,831994,wrong value
+fqwm0045,invoice_number,22981,22981,"right value, wrong page or box"
+fybn0018,invoice_number,N-32-0386,N-32-0386,"right value, wrong page or box"
+fydc0210,invoice_number,84/11,VATREGISTRATIONNO.339024957,wrong value
+fzkj0025,invoice_number,100014,100014,"right value, wrong page or box"
+ggmb0036,invoice_number,CLE897,CLE897,"right value, wrong page or box"
+ghyx0215,invoice_number,988-86,988-86,"right value, wrong page or box"
+glfm0045,invoice_number,17560,17560,"right value, wrong page or box"
+glyg0129,invoice_number,1550-1,1550-1,"right value, wrong page or box"
+gmfh0118,invoice_number,330528,4DATE,wrong value
+gmlv0002,invoice_number,#1198,1198,wrong value
+gqpk0010,invoice_number,716033REV,716033,wrong value
+grdb0022,invoice_number,2131652,2131652,"right value, wrong page or box"
+grlf0045,invoice_number,TBIS-00078,T00-17,wrong value
+gspv0105,invoice_number,00885,533923,wrong value
+gxbd0006,invoice_number,PR12-018901,PR12-018901,"right value, wrong page or box"
+hfhv0061,invoice_number,SEA007628,SNOTPAIDIN30DAYS.,wrong value
+hjbl0010,invoice_number,2189117,2,wrong value
+hjfp0094,invoice_number,PR01-005651,PR01-005651,"right value, wrong page or box"
+hppv0002,invoice_number,A/R C0003317,A/RCO003317,wrong value
+hqpg0039,invoice_number,10075-4083,10G75-4G83,wrong value
+hqvf0145,invoice_number,16816,16816,"right value, wrong page or box"
+hzpn0004,invoice_number,CBH 96-01,CBH96-01,"right value, wrong page or box"
+jhlk0189,invoice_number,VC 3847/A-G,VC3847/A-G,"right value, wrong page or box"
+jhpj0035,invoice_number,171185,171135,wrong value
+kghh0144,invoice_number,#807518,807518,wrong value
+kllh0042,invoice_number,F1651355,31870414,wrong value
+krbj0062,invoice_number,95116,1201PENNSYLVANIAAVENUENW,wrong value
+ktdb0046,invoice_number,520581217,959931452,wrong value
+lfdl0024,invoice_number,04074,04074,"right value, wrong page or box"
+lhxp0073,invoice_number,00341,533868,wrong value
+llbh0038,invoice_number,24965,24965,"right value, wrong page or box"
+lnmx0042,invoice_number,02-0372-J,22-0372-1,wrong value
+lqbv0206,invoice_number,MJA/730550/,MJA/730550/,"right value, wrong page or box"
+lswj0034,invoice_number,04T44636,1614015,wrong value
+lzch0064,invoice_number,Q7504792,4815270,wrong value
+mhbp0055,invoice_number,510122,510122,"right value, wrong page or box"
+mhpg0129,invoice_number,1474-1,223-201-1474,wrong value
+mhvm0091,invoice_number,97CONF-1,97CONF-1,"right value, wrong page or box"
+mjfm0044,invoice_number,9011,9011,"right value, wrong page or box"
+mjgy0047,invoice_number,6447,367,wrong value
+mjjk0042,invoice_number,P285208-00,1507837,wrong value
+mjpy0094,invoice_number,,P.O.BOX92003,spurious
+mpfm0044,invoice_number,094914,094914,"right value, wrong page or box"
+mqnk0010,invoice_number,,2,spurious
+mqxp0045,invoice_number,-83-1205,0ICET-03-1205,wrong value
+mydf0071,invoice_number,1414400,1414400,"right value, wrong page or box"
+mydg0033,invoice_number,1321P,1321P,"right value, wrong page or box"
+nfwb0046,invoice_number,133764746,095810305,wrong value
+nggg0027,invoice_number,00001502,00001502,"right value, wrong page or box"
+nhnd0145,invoice_number,172941,P.O.BOX300F,wrong value
+nkfy0004,invoice_number,#PMr1196,PMR1196,wrong value
+nkxd0060,invoice_number,21661,,missed
+nlbw0181,invoice_number,9908195,FEDERALID#25-1126415,wrong value
+nlyx0146,invoice_number,196768P,C..196768P,wrong value
+npnk0035,invoice_number,017387,46/82/07,wrong value
+nsjj0087,invoice_number,046507,046507,"right value, wrong page or box"
+ntdm0045,invoice_number,11447,11447,"right value, wrong page or box"
+ntdn0001,invoice_number,2198,297,wrong value
+ntwm0045,invoice_number,21678,21678,"right value, wrong page or box"
+nzjh0042,invoice_number,G7866655,31583407,wrong value
+nzwj0042,invoice_number,6814263-FB92,6814263,wrong value
+phfm0045,invoice_number,86237,83868,wrong value
+pjvh0129,invoice_number,1553-1,1553-1,"right value, wrong page or box"
+pkhg0049,invoice_number,9579,9921,wrong value
+pkvh0048,invoice_number,PS-2120217,PS-2120217,"right value, wrong page or box"
+plpm0019,invoice_number,0000472-IN,1,wrong value
+ppbj0022,invoice_number,2009041-1,PHI-046-01,wrong value
+pqmf0145,invoice_number,817391,81331,wrong value
+pymp0031,invoice_number,29246,4/29/87,wrong value
+qgng0129,invoice_number,2L,NO.1L,wrong value
+qhpb0025,invoice_number,0019750,NO.0019750,wrong value
+qlnb0036,invoice_number,1851,1851,"right value, wrong page or box"
+qrmj0107,invoice_number,00615,5333890,wrong value
+qxgm0044,invoice_number,00001744,00001744,"right value, wrong page or box"
+qzwy0047,invoice_number,317302,00--002,wrong value
+rhld0148,invoice_number,5720,,missed
+rndb0044,invoice_number,94101081,94101081,"right value, wrong page or box"
+rpbd0105,invoice_number,00784,53391D,wrong value
+rqkh0042,invoice_number,F9843805,31906958,wrong value
+rxbh0038,invoice_number,26257,26257,"right value, wrong page or box"
+sfbx0063,invoice_number,10052 R,OICE-T.S.FROM25,wrong value
+sfwb0046,invoice_number,133255698,946587672,wrong value
+slmb0108,invoice_number,,P.O.BOX92003,spurious
+snmp0115,invoice_number,4817,25,wrong value
+syng0129,invoice_number,1402-5,1-4,wrong value
+sypy0060,invoice_number,001-3050066,001-3050066,"right value, wrong page or box"
+tflj0110,invoice_number,1457-3,221-201-1457,wrong value
+tfnh0039,invoice_number,,25583573,spurious
+tfyx0118,invoice_number,#1352,1352,wrong value
+tgmf0040,invoice_number,019114,019114,"right value, wrong page or box"
+thvd0030,invoice_number,71233,71233,"right value, wrong page or box"
+tnvf0145,invoice_number,19211,19211,"right value, wrong page or box"
+tphh0144,invoice_number,#805728,805728,wrong value
+trlw0028,invoice_number,140060,140060,"right value, wrong page or box"
+tyvk0067,invoice_number,R068B,R068B,"right value, wrong page or box"
+xfcv0206,invoice_number,MJA/7307762/,MJA/730762/,wrong value
+xkfp0094,invoice_number,PR11-004604,PR11-004604,"right value, wrong page or box"
+xlhd0051,invoice_number,96144,,missed
+xnnj0030,invoice_number,15639,15639,"right value, wrong page or box"
+xpnd0216,invoice_number,3568,3568,"right value, wrong page or box"
+ylfh0144,invoice_number,#807385,807385,wrong value
+ymlb0132,invoice_number,155534-003,3602-00000,wrong value
+yrvf0145,invoice_number,20079,20079,"right value, wrong page or box"
+ysvb0105,invoice_number,00785,53391D,wrong value
+zfkj0110,invoice_number,1573-1,211573,wrong value
+zfnp0115,invoice_number,,NOVEMBER1985,spurious
+zxbh0038,invoice_number,26676,26676,"right value, wrong page or box"
+fhkc0141,invoice_date,"May 31, 1990",,missed
+fjmp0115,invoice_date,"October 8, 1986",,missed
+fkwb0046,invoice_date,05-12-88,,missed
+fmnp0115,invoice_date,"November 5, 1984",,missed
+fybn0018,invoice_date,FEB12/03,,missed
+fzng0129,invoice_date,"September 24, 1982",,missed
+ggmb0036,invoice_date,09/15/95,,missed
+ghyx0215,invoice_date,"February 18, 1986",,missed
+gjfj0071,invoice_date,09/02/84,1984-09-02,"right value, wrong page or box"
+glyg0129,invoice_date,"November 17, 1983",,missed
+gmlv0002,invoice_date,"December 17, 1991",,missed
+grdb0022,invoice_date,02/01/91,1991-02-01,"right value, wrong page or box"
+grxj0110,invoice_date,2/6/87,,missed
+gxbd0006,invoice_date,DEC14/01,,missed
+hgcf0145,invoice_date,01/25/93,1993-01-25,"right value, wrong page or box"
+hjbl0010,invoice_date,03/27/89,,missed
+hjfp0094,invoice_date,JAN04/00,,missed
+hkcx0047,invoice_date,3 31 80,,missed
+hzpx0071,invoice_date,4/14/86,1986-03-07,wrong value
+kghh0144,invoice_date,"December 19, 1983",1983-12-29,wrong value
+krbj0062,invoice_date,,1996-01-03,spurious
+lzch0064,invoice_date,4/19/96,1996-04-19,"right value, wrong page or box"
+mfvh0129,invoice_date,"July 7, 1982",,missed
+mhpg0129,invoice_date,"December 13, 1982",,missed
+mhvm0091,invoice_date,04-21-1997,1997-06-12,wrong value
+mjpy0094,invoice_date,9/1/99,1987-12-01,wrong value
+mpfm0044,invoice_date,09/29/89,1989-09-24,wrong value
+mqnk0010,invoice_date,8 30 85,,missed
+mqxp0045,invoice_date,MAR25/85,,missed
+msnp0115,invoice_date,"December 10, 1985",1985-12-10,"right value, wrong page or box"
+mydf0071,invoice_date,12/06/85,1935-12-06,wrong value
+mydg0033,invoice_date,"October 30, 1986",,missed
+nfwb0046,invoice_date,01/11/88,,missed
+nkfy0004,invoice_date,"November 1, 1996",,missed
+npnk0035,invoice_date,10/28/97,,missed
+nqhd0060,invoice_date,02-26-2001,2001-03-28,wrong value
+ntdn0001,invoice_date,2/4/77,,missed
+phfm0045,invoice_date,10/15/92,1992-09-24,wrong value
+pjvc0030,invoice_date,"SEPT. 30, 1982",,missed
+pjvh0129,invoice_date,"April 17, 1984",,missed
+ppbj0022,invoice_date,5-5-85,1986-05-05,wrong value
+qgng0129,invoice_date,"September 9, 1981",,missed
+qhpb0025,invoice_date,07/28/97,1997-07-28,"right value, wrong page or box"
+qhpy0036,invoice_date,5/10/79,,missed
+qpjd0006,invoice_date,06/08/'01,2001-06-08,wrong value
+qxgm0044,invoice_date,03/12/90,1990-03-12,"right value, wrong page or box"
+qzwy0047,invoice_date,10/18/88,1988-10-16,wrong value
+sfwb0046,invoice_date,11/09/87,,missed
+tflj0110,invoice_date,"September 30, 1982",,missed
+tfyx0118,invoice_date,"December 17, 1993",1993-12-06,wrong value
+tgmf0040,invoice_date,01/31/82,1982-01-31,"right value, wrong page or box"
+tjxp0031,invoice_date,5/31/87,1987-06-11,wrong value
+tphh0144,invoice_date,"December 20, 1982",1982-12-30,wrong value
+xkbf0026,invoice_date,"September 30, 1994",,missed
+xkfp0094,invoice_date,NOV24/99,,missed
+xxbc0146,invoice_date,09/29/89,,missed
+ylfh0144,invoice_date,"November 17, 1983",1983-11-29,wrong value
+zfkj0110,invoice_date,"July 24, 1984",,missed
+ffcy0002,total_amount,,14982.00,spurious
+fflb0108,total_amount,,5450.00,spurious
+ffpm0094,total_amount,"$1,533.54",664.50,wrong value
+fjvp0060,total_amount,,1666.00,spurious
+fkwb0046,total_amount,571.94,539.57,wrong value
+fmjb0108,total_amount,"$3,722.27",3722.27,"right value, wrong page or box"
+fpym0047,total_amount,316.77,316.77,"right value, wrong page or box"
+fqcm0034,total_amount,10.00T,10.00,"right value, wrong page or box"
+fqwm0045,total_amount,,212.98,spurious
+fqxk0189,total_amount,60000.00,11864.00,wrong value
+fybn0018,total_amount,,3910.00,spurious
+fzng0129,total_amount,"$1,610.00",,missed
+gfnk0010,total_amount,"2,050.00",,missed
+ggyv0040,total_amount,$22.00,22.00,"right value, wrong page or box"
+gjfj0071,total_amount,49140.00,41769.00,wrong value
+glfm0045,total_amount,,230.00,spurious
+gmfh0118,total_amount,"2,851.75",,missed
+gmlv0002,total_amount,,5606.25,spurious
+gqpk0010,total_amount,,2000.00,spurious
+grlf0045,total_amount,48.1,,missed
+grxj0110,total_amount,,450.00,spurious
+grxp0028,total_amount,$12.14,775.08,wrong value
+gspv0105,total_amount,,3631.92,spurious
+gxbd0006,total_amount,"2,820.00",195.00,wrong value
+gxlh0027,total_amount,1905.88,1798.00,wrong value
+hfhv0061,total_amount,1414.4,,missed
+hgcf0145,total_amount,350.00,350.00,"right value, wrong page or box"
+hjbl0010,total_amount,,0.00,spurious
+hjfp0094,total_amount,"31,000.00",31000.00,"right value, wrong page or box"
+hmxd0060,total_amount,,99825.50,spurious
+hnjb0108,total_amount,,5237.72,spurious
+hpfh0022,total_amount,,8000.00,spurious
+hryb0108,total_amount,"$12,594.00",,missed
+hsxf0026,total_amount,"2,686.50",2686.50,"right value, wrong page or box"
+hzgk0189,total_amount,85000.00,12801.00,wrong value
+hzpx0071,total_amount,"2,116.65",8015.70,wrong value
+jfyb0108,total_amount,,2975.00,spurious
+jhlk0189,total_amount,240000.00,47456.00,wrong value
+jhnk0189,total_amount,80000.00,80000.00,"right value, wrong page or box"
+jhpj0035,total_amount,132.57,,missed
+jjlh0144,total_amount,"$20,044.80",,missed
+jkkv0031,total_amount,,534.90,spurious
+jykj0071,total_amount,"$3,000.00",,missed
+kghh0144,total_amount,675.00,675.00,"right value, wrong page or box"
+kllh0042,total_amount,$8.88,8.88,"right value, wrong page or box"
+krbj0062,total_amount,"8,075.00",0.00,wrong value
+ktdb0046,total_amount,,48.52,spurious
+kthk0189,total_amount,60000.00,11864.00,wrong value
+lhvm0029,total_amount,15244.92,14382.00,wrong value
+lhxp0073,total_amount,,6179.85,spurious
+llbh0038,total_amount,,4496.68,spurious
+lqbv0206,total_amount,231.00,231.00,"right value, wrong page or box"
+lswj0034,total_amount,93.92,93.92,"right value, wrong page or box"
+lybl0010,total_amount,,11200.00,spurious
+lzfw0051,total_amount,2951.64,2776.00,wrong value
+mfvh0129,total_amount,"$15,000.00",,missed
+mhbp0055,total_amount,$258.00,258.00,"right value, wrong page or box"
+mhpg0129,total_amount,"$10,000.00",,missed
+mjgy0047,total_amount,27.00,27.00,"right value, wrong page or box"
+mjjk0042,total_amount,252.78,213.60,wrong value
+mjpy0094,total_amount,,5500.00,spurious
+mmxh0029,total_amount,436.72,412.00,wrong value
+mqnk0010,total_amount,,27762.00,spurious
+mqxp0045,total_amount,"4,558.55",691.50,wrong value
+msnp0115,total_amount,$1200.00,1200.00,"right value, wrong page or box"
+mydf0071,total_amount,"42,206.75",,missed
+mydg0033,total_amount,$169.96,,missed
+nfwb0046,total_amount,$177.66,167.60,wrong value
+nfyb0108,total_amount,,1800.00,spurious
+nggg0027,total_amount,342.46,323.30,wrong value
+nkxd0060,total_amount,"16,390.00",16390.00,"right value, wrong page or box"
+nlbw0181,total_amount,,493.00,spurious
+nlyx0146,total_amount,17.65,16.65,wrong value
+npdw0051,total_amount,5209.90,4915.00,wrong value
+npnk0035,total_amount,1131.85,1125.00,wrong value
+nqhd0060,total_amount,623.53,593.00,wrong value
+nsjj0087,total_amount,"$115,754.00",,missed
+nsjj0110,total_amount,,2850.00,spurious
+ntwm0045,total_amount,,72.00,spurious
+nzjh0042,total_amount,$442.49,23.46,wrong value
+nznk0010,total_amount,400.00,400.00,"right value, wrong page or box"
+nzwj0042,total_amount,$3.36,33.00,wrong value
+pjvc0030,total_amount,254.25,254.25,"right value, wrong page or box"
+pjvh0129,total_amount,"$ 8,000.00",,missed
+pkhg0049,total_amount,,37405.00,spurious
+pkvh0048,total_amount,14198.70,13395.00,wrong value
+pkwn0016,total_amount,860.00,860.00,"right value, wrong page or box"
+ppbj0022,total_amount,$90.00,9000.00,wrong value
+ppfj0064,total_amount,185.11,,missed
+pplj0110,total_amount,,5000.00,spurious
+ppnx0147,total_amount,56.18,26.75,wrong value
+pqmf0145,total_amount,"$5,040.00",5040.00,"right value, wrong page or box"
+pyfm0189,total_amount,61280.00,7.66,wrong value
+pymp0031,total_amount,470.40,,missed
+qgng0129,total_amount,"$123,000.00",,missed
+qhpy0036,total_amount,,1285.96,spurious
+qlhn0009,total_amount,,27000.00,spurious
+qlnb0036,total_amount,,14025.00,spurious
+qmjp0115,total_amount,,1350.00,spurious
+qpjd0006,total_amount,"$7,000.00",,missed
+qrmj0107,total_amount,"2,308.72",716.14,wrong value
+qxgm0044,total_amount,1732.73,1635.50,wrong value
+qzwy0047,total_amount,,98.74,spurious
+rhld0148,total_amount,20581.27,19416.29,wrong value
+rhyb0108,total_amount,,14000.00,spurious
+rjjp0115,total_amount,,1250.00,spurious
+rndb0044,total_amount,,2.58,spurious
+rpbd0105,total_amount,"23,078.35",27151.00,wrong value
+rpmp0137,total_amount,"$1,350.00",1350.00,"right value, wrong page or box"
+rskw0073,total_amount,$60.00,,missed
+rxbh0038,total_amount,,755.70,spurious
+rzfp0026,total_amount,,13000.00,spurious
+sfbx0063,total_amount,"11,804.80",,missed
+sfwb0046,total_amount,"$1,634.52",1542.00,wrong value
+skpv0105,total_amount,,8742.50,spurious
+snmp0115,total_amount,1.800.00,,missed
+syng0129,total_amount,"$10,370.00",,missed
+tflj0110,total_amount,"$13,425.00",,missed
+tfnh0039,total_amount,8.50,8.50,"right value, wrong page or box"
+tgmf0040,total_amount,70.00,70.00,"right value, wrong page or box"
+thvd0030,total_amount,$494.53,283.55,wrong value
+tjcv0027,total_amount,33.75,33.75,"right value, wrong page or box"
+tjxp0031,total_amount,315.35,,missed
+tnvf0145,total_amount,,1420.02,spurious
+tphh0144,total_amount,"$3,986.47",3796.05,wrong value
+trlw0028,total_amount,$ 200.00,,missed
+tydw0051,total_amount,203.52,192.00,wrong value
+tyvk0067,total_amount,,7708.41,spurious
+xfcv0206,total_amount,2469.00,2469.00,"right value, wrong page or box"
+xkbf0026,total_amount,,1532.45,spurious
+xkfp0094,total_amount,"91,943.91",41070.37,wrong value
+xlhd0051,total_amount,$353.85,,missed
+xmjb0108,total_amount,"$3, 825.50",3825.50,"right value, wrong page or box"
+xnnj0030,total_amount,,15725.00,spurious
+xpnd0216,total_amount,"$ 2,495.97",,missed
+xxbc0146,total_amount,"8,056.24",,missed
+ylfh0144,total_amount,"$6,000.00",6000.00,"right value, wrong page or box"
+ymlb0132,total_amount,"14,037.30CR",,missed
+yrvf0145,total_amount,,181.56,spurious
+ysvb0105,total_amount,"5,842.33",6873.33,wrong value
+yxhv0031,total_amount,,20000.00,spurious
+zfgy0035,total_amount,$ 100.50,97.00,wrong value
+zfkj0110,total_amount,"$ 2,050.00",,missed
+zfnp0115,total_amount,"21,680.00",,missed
+zpgl0036,total_amount,,1284.80,spurious
+zxbh0038,total_amount,,102.00,spurious
+ffcy0002,amount_due,"$15,726.56",15726.56,"right value, wrong page or box"
+fflb0108,amount_due,"$5,450.00",5450.00,"right value, wrong page or box"
+fgwd0023,amount_due,"$3,000.",,missed
+fjvp0060,amount_due,"1,66667",1666.00,wrong value
+fmjb0108,amount_due,,3722.27,spurious
+fqwm0045,amount_due,212.98,,missed
+fybn0018,amount_due,,3910.00,spurious
+glfm0045,amount_due,230.00,,missed
+grxp0028,amount_due,,1011.61,spurious
+gxlh0027,amount_due,,1905.88,spurious
+hjbl0010,amount_due,"$5,000.00",0.00,wrong value
+hlff0097,amount_due,"$11,500",,missed
+hmxd0060,amount_due,"99,825.50",199651.00,wrong value
+jjlh0144,amount_due,,34.56,spurious
+lhvm0029,amount_due,,15244.92,spurious
+llbh0038,amount_due,4496.68,,missed
+lnmx0042,amount_due,"7,820.18",,missed
+mfvh0129,amount_due,"88,000.00",,missed
+mpfm0044,amount_due,922.84,,missed
+npdw0051,amount_due,,5209.90,spurious
+ntwm0045,amount_due,72.00,,missed
+nznk0010,amount_due,,400.00,spurious
+rkfg0101,amount_due,,1099.00,spurious
+rndb0044,amount_due,781.19,778.61,wrong value
+rxbh0038,amount_due,755.70,,missed
+syng0129,amount_due,0,,missed
+tflj0110,amount_due,"$13,425.00",,missed
+tfnh0039,amount_due,,8.50,spurious
+tyvk0067,amount_due,"$8, 864.47",,missed
+xmjb0108,amount_due,,3825.50,spurious
+xpnd0216,amount_due,795.97,,missed
+yrvf0145,amount_due,181.56,,missed
+zpgl0036,amount_due,"$1,284.80",612.66,wrong value
+zxbh0038,amount_due,102.00,,missed
+ffcy0002,purchase_order,M10874-M-193,10380,wrong value
+fflb0108,purchase_order,(12-8-88),341,wrong value
+ffyb0108,purchase_order,351B,3301,wrong value
+fhkc0141,purchase_order,M11794,10380,wrong value
+fjmp0115,purchase_order,#056B,21688,wrong value
+fjvp0060,purchase_order,OH4096,9604HO,wrong value
+fpym0047,purchase_order,,7247-0449,spurious
+fqcm0034,purchase_order,NONE,,missed
+fybn0018,purchase_order,,198261,spurious
+fydc0210,purchase_order,RDL/05333/A,,missed
+fzng0129,purchase_order,#166C,,missed
+ghfk0010,purchase_order,,7003,spurious
+gjfj0071,purchase_order,,13513,spurious
+glyg0129,purchase_order,354C,354C,"right value, wrong page or box"
+gmfh0118,purchase_order,10,330528,wrong value
+gqpk0010,purchase_order,329H,25065,wrong value
+grdb0022,purchase_order,,8538-285,spurious
+grxj0110,purchase_order,006A,25065,wrong value
+gspv0105,purchase_order,,4674,spurious
+gxbd0006,purchase_order,,198261,spurious
+hfhv0061,purchase_order,98020228,98111-0034,wrong value
+hgcf0145,purchase_order,6134,,missed
+hjfp0094,purchase_order,,198261,spurious
+hjpv0105,purchase_order,,2839,spurious
+hkcx0047,purchase_order,,80X,spurious
+hnjb0108,purchase_order,30052,30052,"right value, wrong page or box"
+hpfh0022,purchase_order,,7973,spurious
+hqpg0039,purchase_order,,LMICH00655,spurious
+hryb0108,purchase_order,,25065,spurious
+hsxf0026,purchase_order,,83C422,spurious
+hzpx0071,purchase_order,,95350,spurious
+jfyb0108,purchase_order,351B,25065,wrong value
+jkkv0031,purchase_order,,78484,spurious
+jpkf0130,purchase_order,,91451,spurious
+kfkh0042,purchase_order,,662,spurious
+kllh0042,purchase_order,,662,spurious
+krbj0062,purchase_order,,7566,spurious
+lhxp0073,purchase_order,,8188,spurious
+lnmx0042,purchase_order,,011569,spurious
+lswj0034,purchase_order,,1614015,spurious
+lybl0010,purchase_order,,25065,spurious
+mhbp0055,purchase_order,,26603,spurious
+mjfm0044,purchase_order,86107 1301-5200,,missed
+mjjk0042,purchase_order,2970192,4425,wrong value
+mjpy0094,purchase_order,,21688,spurious
+mqnk0010,purchase_order,227F,21688,wrong value
+mydf0071,purchase_order,,5979,spurious
+nfwb0046,purchase_order,W598492,W59849212/30/87,wrong value
+nfyb0108,purchase_order,351B,25065,wrong value
+nhnd0145,purchase_order,,300F,spurious
+nlbw0181,purchase_order,,400155-W,spurious
+npnk0035,purchase_order,,2810297,spurious
+nsjj0087,purchase_order,,593-899,spurious
+nsjj0110,purchase_order,343C,25065,wrong value
+nznk0010,purchase_order,2868,,missed
+nzwj0042,purchase_order,,85460,spurious
+pkhg0049,purchase_order,,502O,spurious
+pnnp0115,purchase_order,,9735,spurious
+qgmh0008,purchase_order,42514940,26603,wrong value
+qhpy0036,purchase_order,,#861-79,spurious
+qlhn0009,purchase_order,,14636,spurious
+qlnb0036,purchase_order,,7575,spurious
+qmjp0115,purchase_order,006A,25065,wrong value
+qrmj0107,purchase_order,,4674,spurious
+qzwy0047,purchase_order,,38390,spurious
+rhld0148,purchase_order,84057/1302-5200,,missed
+rhyb0108,purchase_order,357B,25065,wrong value
+rjjp0115,purchase_order,343D,25065,wrong value
+rpbd0105,purchase_order,,4674,spurious
+rpmp0137,purchase_order,Esitmate,,missed
+rqkh0042,purchase_order,,662,spurious
+rskw0073,purchase_order,,60607,spurious
+rypm0019,purchase_order,,40666,spurious
+sfbx0063,purchase_order,,5595,spurious
+skhf0034,purchase_order,,20064LANSING,spurious
+slmb0108,purchase_order,348A,92003,wrong value
+syng0129,purchase_order,#43-A,#43-A,"right value, wrong page or box"
+tfnh0039,purchase_order,,91001,spurious
+xkfp0094,purchase_order,,198261,spurious
+xlhd0051,purchase_order,84057/1308,#84057/1308-5100,wrong value
+xlwv0042,purchase_order,NONE,,missed
+yjhd0006,purchase_order,Verbal-Teen H.I.P.,,missed
+ymlb0132,purchase_order,,1111,spurious
+ysvb0105,purchase_order,,4674,spurious
+yxhv0031,purchase_order,,78484,spurious
+zfnp0115,purchase_order,#162C,,missed
+zpgl0036,purchase_order,,740093,spurious

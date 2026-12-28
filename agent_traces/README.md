@@ -1,7 +1,15 @@
-﻿# AI agent traces
+﻿# AI Agent Traces
 
-AI assistance was used during development. The available project record identifies earlier assistant and Claude usage, and an Antigravity read-only project audit.
+AI assistance was used during project development and review.
 
-No genuine exported agent session traces are currently included in this directory. Do not treat this README or manually reconstructed summaries as agent trace evidence.
+## Included trace
 
-If session exports become available, add the original exports after removing credentials and private information. Document any redactions. If exports cannot be obtained, retain this disclosure.
+`antigravity_audit_trace.jsonl` is a sanitized derivative of a genuine Antigravity session dated 28 December 2026.
+
+The session contains 51 records, including 7 command calls and 33 file-read calls. It documents a read-only project audit, not implementation of the extraction pipeline.
+
+## Redactions
+
+The sanitized trace retains record indexes, source types, timestamps, statuses and tool names. It excludes model reasoning, command arguments and tool output content.
+
+The original session exports are retained in the Antigravity local session directory and are not included in this submission.
