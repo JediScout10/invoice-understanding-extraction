@@ -48,3 +48,17 @@ Reconstructed from project files; exact dates are not confirmed.
 - The dataset is licensed under CC BY-NC 4.0. The license permits sharing licensed material and adaptations for noncommercial purposes subject to attribution and other conditions.
 - The license does not specifically clarify whether a derived manifest containing document IDs and split assignments may be published. Permission to publish `data/split_manifest.csv` is unconfirmed; this review makes no claim of legal permission or prohibition.
 - The underlying documents have rights separate from the dataset license. Keep `data/split_manifest.csv` out of Git and do not stage or commit it while publication permission is unconfirmed.
+
+## 28 Dec 2026: frozen held-out evaluation
+
+- Created annotated Git tag `frozen` at commit `97d86bb2b54cec73d3e72c54544ce906fdc4bf29` before held-out evaluation.
+- Ran packaged OCR on all 150 held-out documents. The output contains 150 records and is stored locally at `outputs/test/ocr.jsonl`.
+- Generated baseline and final extraction predictions: 150 records each, 533 baseline proposals and 801 final proposals, zero extraction errors. Both passed schema validation.
+- Evaluated both approaches against the held-out annotations.
+- Baseline micro value F1: 0.6542. Final micro value F1: 0.7541.
+- Baseline value+page+box F1: 0.5277. Final value+page+box F1: 0.6748.
+- Final value F1 by field: invoice_number 0.8231; invoice_date 0.8632; total_amount 0.5856; amount_due 0.7733; purchase_order 0.4324.
+- `amount_due` was the only field whose value F1 decreased relative to baseline.
+- Test predictions and reports are local and excluded from Git. The frozen source was not modified after evaluation.
+- The evaluator assumes reference page 1 because annotations do not contain page numbers; combined metrics do not independently establish true page correctness.
+- Genuine agent trace exports and the demo recording remain outstanding.

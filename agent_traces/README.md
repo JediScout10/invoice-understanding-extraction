@@ -1,3 +1,7 @@
-AI agents were used (an earlier assistant, then Claude). Exported sessions are not yet included.
-Add the real exports here, remove credentials and private data, and note redactions. If an export
-cannot be obtained before the deadline, say so here.
+﻿# AI agent traces
+
+AI assistance was used during development. The available project record identifies earlier assistant and Claude usage, and an Antigravity read-only project audit.
+
+No genuine exported agent session traces are currently included in this directory. Do not treat this README or manually reconstructed summaries as agent trace evidence.
+
+If session exports become available, add the original exports after removing credentials and private information. Document any redactions. If exports cannot be obtained, retain this disclosure.

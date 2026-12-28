@@ -1,4 +1,4 @@
-# Invoice understanding and extraction (INV-CDIP)
+﻿# Invoice understanding and extraction (INV-CDIP)
 
 Offline, rule-based extraction over RapidOCR output. The five fields are `invoice_number`, `invoice_date`, `total_amount`, `amount_due`, and `purchase_order`.
 
@@ -81,8 +81,29 @@ Task 10 (`ppfj0064`) was rechecked. Both `B229572` regions are labelled `invoice
 
 The change log and reviewed export remain local. Genuine agent trace exports and the demo recording are still missing; see `agent_traces/README.md` and `evidence/DEMO.md`.
 
-## Held-out test status
+## Held-out test results
 
-Held-out evaluation has not been performed. The latest Git commit is `ec761fb`; no frozen tag has been created. Do not evaluate the test annotations until the solution is frozen and test predictions have been saved.
+The frozen pipeline at tag `frozen` (commit `97d86bb2b54cec73d3e72c54544ce906fdc4bf29`) was evaluated on 150 held-out documents.
 
-The split is unchanged; see `data/SPLIT_RATIONALE.md` for the missing duplicate/vendor grouping and other limitations.
+| Metric | Baseline | Final |
+|---|---:|---:|
+| Micro value precision | 0.6210 | 0.7347 |
+| Micro value recall | 0.6910 | 0.7745 |
+| Micro value F1 | 0.6542 | 0.7541 |
+| Value+page+box F1 | 0.5277 | 0.6748 |
+
+| Field | Baseline value F1 | Final value F1 |
+|---|---:|---:|
+| invoice_number | 0.6735 | 0.8231 |
+| invoice_date | 0.8571 | 0.8632 |
+| total_amount | 0.4563 | 0.5856 |
+| amount_due | 0.7914 | 0.7733 |
+| purchase_order | 0.2292 | 0.4324 |
+
+The final approach improved aggregate metrics, but `amount_due` performed slightly worse than baseline. Purchase-order extraction remains a weak area.
+
+Test predictions and evaluation reports are stored locally under `outputs/test/` and `reports/test/`; they are excluded from Git. Both approaches processed 150 documents with zero extraction errors and passed schema validation.
+
+The combined score uses the evaluator's page and bounding-box matching rules. Original annotations contain no page numbers, so reference page 1 is assumed; this does not independently establish true page correctness.
+
+The frozen source was not changed after held-out evaluation.
