@@ -29,6 +29,7 @@ artifacts/label_studio/reviewed_export.json
 artifacts/label_studio/change_log.jsonl
 artifacts/label_studio/*.jpg
 artifacts/label_studio/*.png
+artifacts/label_studio/project-1-at-*.json
 
 # Credentials
 .env
