@@ -37,8 +37,8 @@ Reconstructed from project files; exact dates are not confirmed.
 - Human review was completed for 12 Label Studio tasks covering 11 unique development documents. The latest reviewed export and generated change log are preserved locally and excluded from Git because the export contains embedded invoice images.
 - The change log records 46 actions: 34 accepted, 2 rejected, 3 corrected, and 7 added. Task 10 (`ppfj0064`) was rechecked; both `B229572` regions are labelled `invoice_number` and accepted.
 - Genuine agent trace exports are missing. The demo recording is missing.
-- Git history currently ends at `ec761fb` (`Ignore timestamped Label Studio exports`). No frozen tag has been created.
-- The held-out test has not been evaluated. No held-out annotations were accessed during these audits.
+- The extraction pipeline was frozen at annotated tag `frozen`, pointing to commit `97d86bb2b54cec73d3e72c54544ce906fdc4bf29`.
+- The held-out test was evaluated after the freeze. See the 28 Dec 2026 held-out evaluation section below.
 - The split has not been changed. As documented in `data/SPLIT_RATIONALE.md`, duplicate/near-duplicate and vendor grouping were not performed, and vendor/layout/scan-quality coverage targets are not documented. The split-creation script is unavailable.
 - Freeze time and time spent are not recorded.
 
@@ -59,6 +59,6 @@ Reconstructed from project files; exact dates are not confirmed.
 - Baseline value+page+box F1: 0.5277. Final value+page+box F1: 0.6748.
 - Final value F1 by field: invoice_number 0.8231; invoice_date 0.8632; total_amount 0.5856; amount_due 0.7733; purchase_order 0.4324.
 - `amount_due` was the only field whose value F1 decreased relative to baseline.
-- Test predictions and reports are local and excluded from Git. The frozen source was not modified after evaluation.
+- Test predictions remain local under `outputs/test/` and are excluded from Git. Aggregate baseline/final metrics and `RESULTS_SUMMARY.md` are committed under `reports/test/`; document-level disagreement CSVs remain untracked. The frozen source was not modified after evaluation.
 - The evaluator assumes reference page 1 because annotations do not contain page numbers; combined metrics do not independently establish true page correctness.
 - Genuine agent trace exports and the demo recording remain outstanding.

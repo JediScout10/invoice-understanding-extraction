@@ -102,7 +102,7 @@ The frozen pipeline at tag `frozen` (commit `97d86bb2b54cec73d3e72c54544ce906fdc
 
 The final approach improved aggregate metrics, but `amount_due` performed slightly worse than baseline. Purchase-order extraction remains a weak area.
 
-Test predictions and evaluation reports are stored locally under `outputs/test/` and `reports/test/`; they are excluded from Git. Both approaches processed 150 documents with zero extraction errors and passed schema validation.
+Test predictions are stored locally under `outputs/test/` and excluded from Git. Aggregate test metrics and the held-out results summary are committed under `reports/test/`. Document-level disagreement CSVs remain untracked and are not included in the public repository. Both approaches processed 150 documents with zero extraction errors and passed schema validation.
 
 The combined score uses the evaluator's page and bounding-box matching rules. Original annotations contain no page numbers, so reference page 1 is assumed; this does not independently establish true page correctness.
 
