@@ -34,11 +34,13 @@ Reconstructed from project files; exact dates are not confirmed.
 
 ## Remaining work and limitations
 
-- Label Studio configuration and task generation exist, but human review, a reviewed export, and a change log are not complete.
+- Human review was completed for 12 Label Studio tasks covering 11 unique development documents. The latest reviewed export and generated change log are preserved locally and excluded from Git because the export contains embedded invoice images.
+- The change log records 46 actions: 34 accepted, 2 rejected, 3 corrected, and 7 added. Task 10 (`ppfj0064`) was rechecked; both `B229572` regions are labelled `invoice_number` and accepted.
 - Genuine agent trace exports are missing. The demo recording is missing.
-- An initial Git commit exists (badeb12); no frozen tag has been created. The held-out test has not been evaluated; no held-out annotations were accessed during these audits.
+- Git history currently ends at `ec761fb` (`Ignore timestamped Label Studio exports`). No frozen tag has been created.
+- The held-out test has not been evaluated. No held-out annotations were accessed during these audits.
 - The split has not been changed. As documented in `data/SPLIT_RATIONALE.md`, duplicate/near-duplicate and vendor grouping were not performed, and vendor/layout/scan-quality coverage targets are not documented. The split-creation script is unavailable.
-- Freeze time and time spent are not recorded. Changes after held-out testing are not applicable because held-out testing has not occurred.
+- Freeze time and time spent are not recorded.
 
 ## 28 Dec 2026: dataset license review
 

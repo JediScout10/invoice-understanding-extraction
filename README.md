@@ -69,13 +69,20 @@ The split-creation script is unavailable, limiting independent reproduction of t
 
 ## Review and evidence status
 
-Label Studio configuration and development task generation exist in `artifacts/label_studio/`. Human review,
-a reviewed export, and a change log are not complete. Genuine agent trace exports and the demo recording are
-missing; see `agent_traces/README.md` and `evidence/DEMO.md`.
+Human review was completed for 12 Label Studio tasks covering 11 unique development documents. The latest reviewed export is preserved locally under `artifacts/label_studio/` and is excluded from Git because it contains embedded invoice images.
+
+The generated change log contains 46 review actions:
+- Accepted: 34
+- Rejected: 2
+- Corrected: 3
+- Added: 7
+
+Task 10 (`ppfj0064`) was rechecked. Both `B229572` regions are labelled `invoice_number` and recorded as accepted.
+
+The change log and reviewed export remain local. Genuine agent trace exports and the demo recording are still missing; see `agent_traces/README.md` and `evidence/DEMO.md`.
 
 ## Held-out test status
 
-Held-out evaluation has not been performed. An initial Git commit exists (`badeb12`); no frozen tag has been
-created. Do not evaluate the test annotations until the solution is frozen and test predictions have been saved.
-The split is unchanged; see
-`data/SPLIT_RATIONALE.md` for the missing duplicate/vendor grouping and other limitations.
+Held-out evaluation has not been performed. The latest Git commit is `ec761fb`; no frozen tag has been created. Do not evaluate the test annotations until the solution is frozen and test predictions have been saved.
+
+The split is unchanged; see `data/SPLIT_RATIONALE.md` for the missing duplicate/vendor grouping and other limitations.
