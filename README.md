@@ -1,4 +1,4 @@
-﻿# Invoice understanding and extraction (INV-CDIP)
+# Invoice understanding and extraction (INV-CDIP)
 
 Offline, rule-based extraction over RapidOCR output. The five fields are `invoice_number`, `invoice_date`, `total_amount`, `amount_due`, and `purchase_order`.
 
@@ -83,7 +83,7 @@ The change log and reviewed export remain local. Genuine agent trace exports and
 
 ## Held-out test results
 
-The frozen pipeline at tag `frozen` (commit `97d86bb2b54cec73d3e72c54544ce906fdc4bf29`) was evaluated on 150 held-out documents.
+The frozen pipeline at tag `frozen` (commit `4c5fa0b5f0043655f9324629048a4e482a55b4d6`) was evaluated on 150 held-out documents.
 
 | Metric | Baseline | Final |
 |---|---:|---:|
@@ -107,3 +107,4 @@ Test predictions are stored locally under `outputs/test/` and excluded from Git.
 The combined score uses the evaluator's page and bounding-box matching rules. Original annotations contain no page numbers, so reference page 1 is assumed; this does not independently establish true page correctness.
 
 The frozen source was not changed after held-out evaluation.
+
