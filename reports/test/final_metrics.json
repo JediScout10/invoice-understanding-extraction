@@ -1,0 +1,117 @@
+{
+ "git_commit": "97d86bb2b54cec73d3e72c54544ce906fdc4bf29",
+ "manifest_sha256": "53c60d466496bf58fc8370675b6eaab52c7106cce4c14c50fcdd17ee9a8f89ea",
+ "split": "test",
+ "approach": "final",
+ "documents": 150,
+ "predictions_sha256": "08e1b9538b284fc43d4c03770cefd317af47f3c419b755567a000ea483b22c06",
+ "fields": {
+  "invoice_number": {
+   "annotated": 147,
+   "predicted": 147,
+   "correct": 121,
+   "incorrect": 23,
+   "missed": 3,
+   "spurious": 3,
+   "value": {
+    "precision": 0.8231,
+    "recall": 0.8231,
+    "f1": 0.8231
+   },
+   "value_page_box": {
+    "correct": 108,
+    "precision": 0.7347,
+    "recall": 0.7347,
+    "f1": 0.7347
+   }
+  },
+  "invoice_date": {
+   "annotated": 147,
+   "predicted": 138,
+   "correct": 123,
+   "incorrect": 12,
+   "missed": 12,
+   "spurious": 3,
+   "value": {
+    "precision": 0.8913,
+    "recall": 0.8367,
+    "f1": 0.8632
+   },
+   "value_page_box": {
+    "correct": 113,
+    "precision": 0.8188,
+    "recall": 0.7687,
+    "f1": 0.793
+   }
+  },
+  "total_amount": {
+   "annotated": 90,
+   "predicted": 91,
+   "correct": 53,
+   "incorrect": 11,
+   "missed": 26,
+   "spurious": 27,
+   "value": {
+    "precision": 0.5824,
+    "recall": 0.5889,
+    "f1": 0.5856
+   },
+   "value_page_box": {
+    "correct": 44,
+    "precision": 0.4835,
+    "recall": 0.4889,
+    "f1": 0.4862
+   }
+  },
+  "amount_due": {
+   "annotated": 70,
+   "predicted": 80,
+   "correct": 58,
+   "incorrect": 6,
+   "missed": 6,
+   "spurious": 16,
+   "value": {
+    "precision": 0.725,
+    "recall": 0.8286,
+    "f1": 0.7733
+   },
+   "value_page_box": {
+    "correct": 51,
+    "precision": 0.6375,
+    "recall": 0.7286,
+    "f1": 0.68
+   }
+  },
+  "purchase_order": {
+   "annotated": 25,
+   "predicted": 49,
+   "correct": 16,
+   "incorrect": 5,
+   "missed": 4,
+   "spurious": 28,
+   "value": {
+    "precision": 0.3265,
+    "recall": 0.64,
+    "f1": 0.4324
+   },
+   "value_page_box": {
+    "correct": 16,
+    "precision": 0.3265,
+    "recall": 0.64,
+    "f1": 0.4324
+   }
+  }
+ },
+ "micro": {
+  "value": {
+   "precision": 0.7347,
+   "recall": 0.7745,
+   "f1": 0.7541
+  },
+  "value_page_box": {
+   "precision": 0.6574,
+   "recall": 0.6931,
+   "f1": 0.6748
+  }
+ }
+}
