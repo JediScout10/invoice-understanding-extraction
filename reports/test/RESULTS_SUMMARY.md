@@ -42,7 +42,17 @@
 
 ## Reproducibility identifiers
 
-- Frozen extraction commit: `97d86bb2b54cec73d3e72c54544ce906fdc4bf29`
+- Frozen extraction commit: `4c5fa0b5f0043655f9324629048a4e482a55b4d6` (the metrics files record `97d86bb2b54cec73d3e72c54544ce906fdc4bf29`, the hash before Git history was rewritten to remove invoice-bearing files)
 - Split manifest SHA-256: `53c60d466496bf58fc8370675b6eaab52c7106cce4c14c50fcdd17ee9a8f89ea`
 - Baseline predictions SHA-256: `c1433b4ca6d9d35e23619009968bffd2eeb68717b0454e017522286c8864768a`
 - Final predictions SHA-256: `08e1b9538b284fc43d4c03770cefd317af47f3c419b755567a000ea483b22c06`
+
+## Error counts (final approach, test)
+
+| Field | Annotated | Predicted | Correct | Wrong value | Missed | Predicted but not annotated |
+|---|---:|---:|---:|---:|---:|---:|
+| invoice_number | 147 | 147 | 121 | 23 | 3 | 3 |
+| invoice_date | 147 | 138 | 123 | 12 | 12 | 3 |
+| total_amount | 90 | 91 | 53 | 11 | 26 | 27 |
+| amount_due | 70 | 80 | 58 | 6 | 6 | 16 |
+| purchase_order | 25 | 49 | 16 | 5 | 4 | 28 |

@@ -2,7 +2,7 @@
 Validate: `uv run python -m invoice.validate --split dev --approach final`
 
 - **Extraction record** ([schema](schemas/extraction.schema.json)): one line per PDF: id, filename, fileurl, fields.
-  Every chosen field present; string or null. Real examples: `outputs/dev/final/extractions.jsonl`.
+  Every chosen field present; string or null. Real examples are generated at `outputs/dev/final/extractions.jsonl`; they are not published because they contain invoice values.
   `fileurl` follows the Industry Documents Library pattern seen in page footers; links are not individually checked.
 - **Proposal** ([schema](schemas/proposal.schema.json)): pages numbered from 1; box `[x1,y1,x2,y2]` in pixels of the
   200 DPI page image. `selected` marks the one behind the record; other occurrences of the same value are kept.

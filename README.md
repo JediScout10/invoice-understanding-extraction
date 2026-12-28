@@ -1,27 +1,65 @@
 # Invoice understanding and extraction (INV-CDIP)
 
-Offline, rule-based extraction over RapidOCR output. The five fields are `invoice_number`, `invoice_date`, `total_amount`, `amount_due`, and `purchase_order`.
+Offline, rule-based extraction over RapidOCR output for `invoice_number`, `invoice_date`, `total_amount`,
+`amount_due` and `purchase_order` ([why these five](artifacts/chosen_fields.json)). No paid APIs.
+
+## Deliverables
+
+| Item | Location |
+|---|---|
+| Source | `src/invoice/` |
+| Explorations (percent-format) | `notebooks/` |
+| Earlier experiments (V9, V10, V10.1) | `experiments/` |
+| Schemas and data contracts | `schemas/`, [DATA_CONTRACTS.md](DATA_CONTRACTS.md) |
+| Split rationale | [data/SPLIT_RATIONALE.md](data/SPLIT_RATIONALE.md) |
+| Development and test metrics | `reports/dev/`, [reports/test/RESULTS_SUMMARY.md](reports/test/RESULTS_SUMMARY.md) |
+| Model record | [artifacts/models.json](artifacts/models.json) |
+| Label Studio config | [artifacts/label_studio/config.xml](artifacts/label_studio/config.xml) |
+| Work log | [PROCESS.md](PROCESS.md) |
+| AI traces and demo status | [agent_traces/README.md](agent_traces/README.md), [evidence/DEMO.md](evidence/DEMO.md) |
+
+**Not published:** split manifest, PDFs, annotations, per-document predictions and disagreements, Label Studio
+exports, change log and screenshots. They contain invoice data, or permission to publish them is unconfirmed.
 
 ## Setup
 
     uv sync --locked
 
-Python 3.12. Put the development PDFs in `data/pdfs/` (ignored by Git). The development annotations are external:
-`C:\Users\rohit\Downloads\INV-CDIP-Dataset\annotation`. `data/annotations/` is absent.
+Python 3.12, CPU only (ONNX Runtime); no GPU is used. Obtain the dataset separately and put the PDFs in `data/pdfs/`.
+Every data command also needs `data/split_manifest.csv` (SHA-256
+`53c60d466496bf58fc8370675b6eaab52c7106cce4c14c50fcdd17ee9a8f89ea`). **A fresh clone cannot run them without it.**
 
 ## Development commands
-
-Run from the repository root:
 
     uv run python -m invoice.ocr --split dev --pdf-dir data/pdfs --out outputs/dev/ocr.jsonl
     uv run python -m invoice.extract --split dev --ocr outputs/dev/ocr.jsonl --approach final
     uv run python -m invoice.validate --split dev --approach final
-    uv run python -m invoice.evaluate --split dev --approach final --annotations "C:\Users\rohit\Downloads\INV-CDIP-Dataset\annotation"
+    uv run python -m invoice.evaluate --split dev --approach final --annotations PATH_TO_ANNOTATIONS
 
-Use `--approach baseline` for the baseline extraction or evaluation. The extraction CLI writes to
-`outputs/<split>/<approach>/`; the evaluation CLI writes to `reports/<split>/` and has no custom output-path
-option. Running evaluation again will overwrite that approach's existing reports. Audit-only predictions and
-metrics were generated separately under `outputs/dev/audit/` and `reports/dev/audit/`.
+Use `--approach baseline` for the baseline. Outputs go to `outputs/<split>/<approach>/` and reports to
+`reports/<split>/`; re-running evaluation overwrites the existing report.
+
+## Test commands
+
+Run only with the code at the `frozen` tag. Save predictions before using test annotations.
+
+    uv run python -m invoice.ocr --split test --pdf-dir data/pdfs --out outputs/test/ocr.jsonl
+    uv run python -m invoice.extract --split test --ocr outputs/test/ocr.jsonl --approach baseline
+    uv run python -m invoice.extract --split test --ocr outputs/test/ocr.jsonl --approach final
+    uv run python -m invoice.evaluate --split test --approach baseline --annotations PATH_TO_ANNOTATIONS
+    uv run python -m invoice.evaluate --split test --approach final --annotations PATH_TO_ANNOTATIONS
+
+## Label Studio
+
+Run separately from the project environment:
+
+    uvx --python 3.12 --from "label-studio==1.23.2" --with "numpy==2.2.6" --with "sentry-sdk>=2.16,<3" python -m label_studio.server start
+
+Paste `config.xml` into the labeling interface. Create tasks (the IDs must be development documents), import the
+JSON, review, export as JSON, then build the change log:
+
+    uv run python -m invoice.labelstudio tasks --doc-ids ID1,ID2 --pdf-dir data/pdfs
+    uv run python -m invoice.labelstudio changes --export PATH_TO_EXPORT
 
 ## Development results
 

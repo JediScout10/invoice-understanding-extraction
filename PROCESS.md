@@ -28,7 +28,7 @@ Reconstructed from project files; exact dates are not confirmed.
 - Ran the packaged OCR command on the development split into `outputs/dev/ocr_audit.jsonl`, leaving `outputs/dev/ocr.jsonl` untouched. The command completed for all 200 development PDFs and 334 pages with zero OCR failures. Two invocations stopped with `OSError [Errno 22]` while writing at 160 and 199 processed documents; resuming completed the remaining work.
 - Compared the audit OCR with the prior artifact: page counts and dimensions matched; OCR text entries were 25,448 versus 25,389, with 3,799 text-string, 10,645 confidence-score, and 5,745 bounding-box differences.
 - Generated baseline and final predictions from the audit OCR into `outputs/dev/audit/{baseline,final}/` using a temporary script calling the extraction function directly. Each has 200 records and zero extraction errors; the baseline has 675 proposals and final has 1,137. Both prediction sets passed the existing schemas.
-- Evaluated only against development annotations at `C:\Users\rohit\Downloads\INV-CDIP-Dataset\annotation`. Latest audit-only micro value F1: baseline 0.6286, final 0.7727. Latest audit-only micro value+page+box F1: baseline 0.4992, final 0.6985. Audit reports are in `reports/dev/audit/`; historical reports in `reports/dev/` were preserved.
+- Evaluated only against development annotations in a local folder outside the repository. Latest audit-only micro value F1: baseline 0.6286, final 0.7727. Latest audit-only micro value+page+box F1: baseline 0.4992, final 0.6985. Audit reports are in `reports/dev/audit/`; historical reports in `reports/dev/` were preserved.
 - The evaluator assumes reference page 1 because annotations have no page number. Combined scores do not establish true page correctness.
 - Audited all three OCR model files and recorded their sizes, hashes, tensor-element counts, and licensing evidence in `artifacts/models.json`. The total is 7,854,927 stored ONNX tensor elements, not a verified trainable-parameter count. The legacy classifier's Apache-2.0 evidence relies on RapidOCR's installed model-specific license notice; a separate upstream classifier-specific model card was not located.
 
@@ -37,7 +37,7 @@ Reconstructed from project files; exact dates are not confirmed.
 - Human review was completed for 12 Label Studio tasks covering 11 unique development documents. The latest reviewed export and generated change log are preserved locally and excluded from Git because the export contains embedded invoice images.
 - The change log records 46 actions: 34 accepted, 2 rejected, 3 corrected, and 7 added. Task 10 (`ppfj0064`) was rechecked; both `B229572` regions are labelled `invoice_number` and accepted.
 - Genuine agent trace exports are missing. The demo recording is missing.
-- The extraction pipeline was frozen at annotated tag `frozen`, pointing to commit `97d86bb2b54cec73d3e72c54544ce906fdc4bf29`.
+- The extraction pipeline was frozen at annotated tag `frozen`, now pointing to commit `4c5fa0b5f0043655f9324629048a4e482a55b4d6` (the metrics files record `97d86bb2b54cec73d3e72c54544ce906fdc4bf29`, the hash before Git history was rewritten to remove invoice-bearing files).
 - The held-out test was evaluated after the freeze. See the 28 Dec 2026 held-out evaluation section below.
 - The split has not been changed. As documented in `data/SPLIT_RATIONALE.md`, duplicate/near-duplicate and vendor grouping were not performed, and vendor/layout/scan-quality coverage targets are not documented. The split-creation script is unavailable.
 - Freeze time and time spent are not recorded.
@@ -51,7 +51,7 @@ Reconstructed from project files; exact dates are not confirmed.
 
 ## 28 Dec 2026: frozen held-out evaluation
 
-- Created annotated Git tag `frozen` at commit `97d86bb2b54cec73d3e72c54544ce906fdc4bf29` before held-out evaluation.
+- Created annotated Git tag `frozen` before held-out evaluation; it now points to `4c5fa0b5f0043655f9324629048a4e482a55b4d6` (the metrics files record `97d86bb2b54cec73d3e72c54544ce906fdc4bf29`, the hash before Git history was rewritten to remove invoice-bearing files).
 - Ran packaged OCR on all 150 held-out documents. The output contains 150 records and is stored locally at `outputs/test/ocr.jsonl`.
 - Generated baseline and final extraction predictions: 150 records each, 533 baseline proposals and 801 final proposals, zero extraction errors. Both passed schema validation.
 - Evaluated both approaches against the held-out annotations.
@@ -62,3 +62,8 @@ Reconstructed from project files; exact dates are not confirmed.
 - Test predictions remain local under `outputs/test/` and are excluded from Git. Aggregate baseline/final metrics and `RESULTS_SUMMARY.md` are committed under `reports/test/`; document-level disagreement CSVs remain untracked. The frozen source was not modified after evaluation.
 - The evaluator assumes reference page 1 because annotations do not contain page numbers; combined metrics do not independently establish true page correctness.
 - Genuine agent trace exports and the demo recording remain outstanding.
+
+## 28 Dec 2026: publication cleanup and clean-clone check
+
+- Removed an image-bearing Label Studio export and an invoice screenshot from Git history. A private backup of the old history is kept outside the repository.
+- A fresh clone installed with `uv sync --frozen` and all four module help commands ran. Data-dependent commands cannot run there because the split manifest is not published.
