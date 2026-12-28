@@ -31,6 +31,11 @@ artifacts/label_studio/*.jpg
 artifacts/label_studio/*.png
 artifacts/label_studio/project-1-at-*.json
 
+# Private evaluation and split artifacts
+data/split_manifest.csv
+reports/test/baseline_disagreements.csv
+reports/test/final_disagreements.csv
+
 # Credentials
 .env
 .env.*
