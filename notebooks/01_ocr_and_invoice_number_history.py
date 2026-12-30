@@ -86,7 +86,7 @@ else:
 # %%
 # original cell 5
 # !python -m pip install paddlepaddle-gpu==3.2.2 \
-    -i https://www.paddlepaddle.org.cn/packages/stable/cu126/
+#    -i https://www.paddlepaddle.org.cn/packages/stable/cu126/
 
 # %%
 # original cell 6
@@ -265,7 +265,7 @@ print("\nWorking directory:", os.getcwd())
 # %%
 # original cell 15
 # !python -m pip install paddlepaddle-gpu==3.2.2 \
-    -i https://www.paddlepaddle.org.cn/packages/stable/cu126/
+#    -i https://www.paddlepaddle.org.cn/packages/stable/cu126/
 
 # %%
 # original cell 16

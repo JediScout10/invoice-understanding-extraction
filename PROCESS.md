@@ -67,3 +67,11 @@ Reconstructed from project files; exact dates are not confirmed.
 
 - Removed an image-bearing Label Studio export and an invoice screenshot from Git history. A private backup of the old history is kept outside the repository.
 - A fresh clone installed with `uv sync --frozen` and all four module help commands ran. Data-dependent commands cannot run there because the split manifest is not published.
+
+## Later status update (supersedes "remaining" and "excluded" notes above)
+
+- The demo has been recorded. The link and outline are in `evidence/DEMO.md`.
+- Commit `3b32e1f` added the split manifest, development and test predictions, disagreement reports and Label Studio review files to the public repository. Earlier entries saying these were excluded describe the state at that time.
+- A sanitized trace of a read-only Antigravity audit is in `agent_traces/`. It does not cover implementation and omits prompts, responses, command arguments and tool results. Other session traces are not included.
+- The private Git-history backup mentioned above was not found in a search of Downloads. Equivalence of the old and rewritten frozen code has not been independently checked.
+- OCR of the 150 test documents took 19.3 minutes on CPU (sum of per-document times).

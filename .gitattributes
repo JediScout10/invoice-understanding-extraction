@@ -1,0 +1,2 @@
+data/split_manifest.csv text eol=crlf
+outputs/test/*/extractions.jsonl text eol=crlf

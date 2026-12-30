@@ -1,17 +1,18 @@
-﻿# Demo evidence
+# Demo evidence
 
-Recording link: TODO — add the actual video URL after recording and uploading.
+Recording: https://drive.google.com/file/d/1RtX1_8Hnq5gwAm4d-7mv0JN8Ynspw0kB/view?usp=drive_link
 
-Required recording: approximately 15 minutes, with camera and screen visible.
+## Timestamped outline
+- 0:00 Introduction and chosen fields
+- 1:30 Dataset and split
+- 3:00 OCR and extraction pipeline
+- 5:30 Invoice-number experiments
+- 7:30 Failure analysis
+- 8:30 Outputs and data contracts
+- 10:00 Validation
+- 11:00 Label Studio review
+- 12:30 Held-out evaluation and limitations
+- 14:15 AI use and conclusion
 
-Suggested outline:
-- 0:00 — Assignment and dataset split
-- 2:00 — OCR pipeline and processing
-- 3:30 — Invoice-number experiments
-- 6:00 — Other fields and extraction limitations
-- 8:00 — Schemas, predictions, and validation
-- 9:30 — Label Studio human review and change log
-- 12:00 — Frozen held-out evaluation results
-- 14:00 — AI assistance, limitations, and next steps
-
-Use actual project outputs and explain the work in your own words. Do not present unverified agent traces or claim that missing evidence exists.
+## Correction to the recording
+OCR time was recorded: 19.3 minutes on CPU for the 150 test documents. No GPU was used.

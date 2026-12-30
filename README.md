@@ -18,16 +18,16 @@ Offline, rule-based extraction over RapidOCR output for `invoice_number`, `invoi
 | Work log | [PROCESS.md](PROCESS.md) |
 | AI traces and demo status | [agent_traces/README.md](agent_traces/README.md), [evidence/DEMO.md](evidence/DEMO.md) |
 
-**Not published:** split manifest, PDFs, annotations, per-document predictions and disagreements, Label Studio
-exports, change log and screenshots. They contain invoice data, or permission to publish them is unconfirmed.
+**Published:** split manifest, per-document predictions and disagreements, Label Studio exports and change log.
+**Not published:** PDFs, annotations and OCR output.
 
 ## Setup
 
     uv sync --locked
 
 Python 3.12, CPU only (ONNX Runtime); no GPU is used. Obtain the dataset separately and put the PDFs in `data/pdfs/`.
-Every data command also needs `data/split_manifest.csv` (SHA-256
-`53c60d466496bf58fc8370675b6eaab52c7106cce4c14c50fcdd17ee9a8f89ea`). **A fresh clone cannot run them without it.**
+Every data command checks `data/split_manifest.csv` (SHA-256
+`53c60d466496bf58fc8370675b6eaab52c7106cce4c14c50fcdd17ee9a8f89ea`, Windows line endings, set by `.gitattributes`).
 
 ## Development commands
 
@@ -95,54 +95,26 @@ are recorded in `artifacts/models.json`.
 
 ## Dataset license and split manifest
 
-The original dataset README and `LICENSE.txt` identify the dataset license as CC BY-NC 4.0. It permits sharing
-licensed material and adaptations for noncommercial purposes, subject to attribution and other conditions.
-The license does not specifically clarify whether publishing a derived document-ID split manifest is permitted,
-so permission to publish `data/split_manifest.csv` is unconfirmed. This is not a claim of legal permission or
-prohibition. The underlying documents have rights separate from the dataset license.
-
-The manifest exists locally and records the frozen seed-42 split: 200 development and 150 held-out documents.
-The split-creation script is unavailable, limiting independent reproduction of the exact split. Keep
-`data/split_manifest.csv` out of Git; do not stage or commit it while publication permission is unconfirmed.
+The dataset README and `LICENSE.txt` identify CC BY-NC 4.0. The underlying documents have separate rights.
+The split-creation script is unavailable; see [data/SPLIT_RATIONALE.md](data/SPLIT_RATIONALE.md).
 
 ## Review and evidence status
 
-Human review was completed for 12 Label Studio tasks covering 11 unique development documents. The latest reviewed export is preserved locally under `artifacts/label_studio/` and is excluded from Git because it contains embedded invoice images.
-
-The generated change log contains 46 review actions:
-- Accepted: 34
-- Rejected: 2
-- Corrected: 3
-- Added: 7
-
-Task 10 (`ppfj0064`) was rechecked. Both `B229572` regions are labelled `invoice_number` and recorded as accepted.
-
-The change log and reviewed export remain local. Genuine agent trace exports and the demo recording are still missing; see `agent_traces/README.md` and `evidence/DEMO.md`.
+12 Label Studio tasks, 11 development documents, 46 actions: 34 accepted, 2 rejected, 3 corrected, 7 added.
+The export and change log are in `artifacts/label_studio/`. The demo link is in [evidence/DEMO.md](evidence/DEMO.md).
+The agent trace covers a read-only audit only; see [agent_traces/README.md](agent_traces/README.md).
 
 ## Held-out test results
 
-The frozen pipeline at tag `frozen` (commit `4c5fa0b5f0043655f9324629048a4e482a55b4d6`) was evaluated on 150 held-out documents.
+The frozen pipeline (tag `frozen`, commit `4c5fa0b5f0043655f9324629048a4e482a55b4d6`) ran on 150 documents.
+Value F1: baseline 0.6542, final 0.7541. Value+page+box F1: baseline 0.5277, final 0.6748 (page 1 assumed).
+`amount_due` declined and purchase order remains weak. Details:
+[reports/test/RESULTS_SUMMARY.md](reports/test/RESULTS_SUMMARY.md).
 
-| Metric | Baseline | Final |
-|---|---:|---:|
-| Micro value precision | 0.6210 | 0.7347 |
-| Micro value recall | 0.6910 | 0.7745 |
-| Micro value F1 | 0.6542 | 0.7541 |
-| Value+page+box F1 | 0.5277 | 0.6748 |
+## Re-scoring saved test predictions
 
-| Field | Baseline value F1 | Final value F1 |
-|---|---:|---:|
-| invoice_number | 0.6735 | 0.8231 |
-| invoice_date | 0.8571 | 0.8632 |
-| total_amount | 0.4563 | 0.5856 |
-| amount_due | 0.7914 | 0.7733 |
-| purchase_order | 0.2292 | 0.4324 |
+The freeze check rejects a manifest committed after the tag, so score from the tag with the files copied in:
 
-The final approach improved aggregate metrics, but `amount_due` performed slightly worse than baseline. Purchase-order extraction remains a weak area.
-
-Test predictions are stored locally under `outputs/test/` and excluded from Git. Aggregate test metrics and the held-out results summary are committed under `reports/test/`. Document-level disagreement CSVs remain untracked and are not included in the public repository. Both approaches processed 150 documents with zero extraction errors and passed schema validation.
-
-The combined score uses the evaluator's page and bounding-box matching rules. Original annotations contain no page numbers, so reference page 1 is assumed; this does not independently establish true page correctness.
-
-The frozen source was not changed after held-out evaluation.
-
+    git checkout frozen
+    git -c core.autocrlf=true restore --source=main --worktree -- data/split_manifest.csv outputs/test
+    uv run python -m invoice.evaluate --split test --approach final --annotations PATH_TO_ANNOTATIONS
